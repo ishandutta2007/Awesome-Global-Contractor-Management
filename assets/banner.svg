@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120" />
+      <stop offset="50%" stop-color="#111c33" />
+      <stop offset="100%" stop-color="#090d16" />
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3b82f6" stop-opacity="0" />
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0" />
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="1" opacity="0.6" />
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="360" rx="16" fill="url(#bgGrad)" />
+  <rect width="1200" height="360" rx="16" fill="url(#grid)" />
+
+  <!-- Animated Background Orbs -->
+  <circle cx="240" cy="120" r="190" fill="url(#orb1)">
+    <animate attributeName="cx" values="240;300;240" dur="10s" repeatCount="indefinite" />
+    <animate attributeName="cy" values="120;150;120" dur="8s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="960" cy="240" r="210" fill="url(#orb2)">
+    <animate attributeName="cx" values="960;900;960" dur="12s" repeatCount="indefinite" />
+    <animate attributeName="cy" values="240;200;240" dur="9s" repeatCount="indefinite" />
+  </circle>
+
+  <!-- Animated Network Nodes (Background) -->
+  <g stroke="#38bdf8" stroke-width="1.2" opacity="0.28">
+    <line x1="110" y1="80" x2="260" y2="55" />
+    <line x1="260" y1="55" x2="410" y2="95" />
+    <line x1="820" y1="295" x2="980" y2="275" />
+    <line x1="980" y1="275" x2="1100" y2="305" />
+  </g>
+  <g fill="#38bdf8" opacity="0.55">
+    <circle cx="110" cy="80" r="3.5">
+      <animate attributeName="r" values="3;5;3" dur="3s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="260" cy="55" r="3.5">
+      <animate attributeName="r" values="4;2.5;4" dur="4s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="410" cy="95" r="3.5">
+      <animate attributeName="r" values="3;5;3" dur="3.5s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="820" cy="295" r="3.5">
+      <animate attributeName="r" values="3.5;5.5;3.5" dur="4s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="980" cy="275" r="3.5">
+      <animate attributeName="r" values="4;2.5;4" dur="3s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="1100" cy="305" r="3.5">
+      <animate attributeName="r" values="3;5;3" dur="3.8s" repeatCount="indefinite" />
+    </circle>
+  </g>
+
+  <!-- Animated Accent Line -->
+  <rect x="200" y="232" width="800" height="2" fill="url(#accentLine)">
+    <animate attributeName="opacity" values="0.4;1;0.4" dur="4s" repeatCount="indefinite" />
+  </rect>
+
+  <!-- Foreground Title & Subtitle (Always unobstructed) -->
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" text-anchor="middle">
+    <text x="600" y="152" font-size="42" font-weight="800" fill="#f8fafc" letter-spacing="-0.5">
+      Awesome Global Contractor Management
+    </text>
+    <text x="600" y="196" font-size="19" font-weight="400" fill="#cbd5e1">
+      Curated SaaS Platforms &amp; Open-Source Projects for International Onboarding, Compliance &amp; Payouts
+    </text>
+  </g>
+
+  <!-- Foreground Feature Pills -->
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" text-anchor="middle">
+    <rect x="195" y="256" width="175" height="32" rx="16" fill="#1e293b" stroke="#38bdf8" stroke-opacity="0.45" />
+    <text x="282.5" y="277" fill="#e2e8f0">Localized Contracts</text>
+
+    <rect x="390" y="256" width="195" height="32" rx="16" fill="#1e293b" stroke="#10b981" stroke-opacity="0.45" />
+    <text x="487.5" y="277" fill="#e2e8f0">W-8 / W-9 &amp; Tax Forms</text>
+
+    <rect x="605" y="256" width="195" height="32" rx="16" fill="#1e293b" stroke="#38bdf8" stroke-opacity="0.45" />
+    <text x="702.5" y="277" fill="#e2e8f0">Multi-Currency Payouts</text>
+
+    <rect x="820" y="256" width="185" height="32" rx="16" fill="#1e293b" stroke="#10b981" stroke-opacity="0.45" />
+    <text x="912.5" y="277" fill="#e2e8f0">Open-Source &amp; SaaS</text>
+  </g>
+</svg>
