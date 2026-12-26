@@ -29,6 +29,7 @@ Contributions welcome! Open a PR to add or update entries. Keep descriptions fac
 - [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
 - [🤝 How to Contribute](#-how-to-contribute)
 - [📈 Star History](#-star-history)
+- [💖 Support](#-support)
 - [⚖️ Disclaimer](#️-disclaimer)
 
 ---
@@ -120,6 +121,17 @@ The global contractor and contract lifecycle management (CLM/GCM) software marke
 ## 📈 Star History
 
 [![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Global-Contractor-Management&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Global-Contractor-Management&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for exploring **Awesome Global Contractor Management**! If you found this directory helpful, please consider:
+
+- ⭐ **Starring** the repository to help others discover it
+- 🍴 **Forking** and contributing new SaaS platforms or open-source projects
+- 📢 **Sharing** it with your team, network, or community
+- ☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)** to support ongoing maintenance and curation
 
 ---
 
