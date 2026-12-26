@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Deel Contractor Management](https://deel.com)**  
-
-  Global contractor management platform offering localized contracts across 150+ countries, automated W-8/W-9 tax collection, misclassification protection (Deel Shield), and 15+ multi-currency payout methods.
-
-
-
-- **[Remote Contractor Management](https://remote.com)**  
-
-  International contractor platform providing automated localized agreements, self-serve onboarding, consolidated multi-currency invoicing, and IP protection in dozens of jurisdictions.
-
-
-
-- **[Rippling Contractor Management](https://rippling.com)**  
-
-  Unified workforce platform automating global contractor onboarding, localized contract generation, app/device provisioning, and local-currency payouts across 185+ countries.
-
-
-
-- **[Oyster](https://oysterhr.com)**  
-
-  Global employment and contractor management platform simplifying cross-border agreements, automated monthly invoicing, tax compliance, and fast local-currency disbursements.
-
-
-
-- **[Plane](https://plane.com)**  
-
-  Global HR, payroll, and contractor platform supporting automated onboarding, localized contracts, and zero-FX-markup international payouts in 240+ countries and territories.
-
-
-
-- **[Papaya Global](https://papayaglobal.com)**  
-
-  Enterprise global workforce payments and contractor management suite uniting automated compliance validation, cross-border tax workflows, and regulated global payment rails.
-
-
-
-- **[Wingspan](https://wingspan.app)**  
-
-  End-to-end contractor management and payments platform automating onboarding, 1099/W-8 tax compliance, instant payouts, and embedded contractor benefits.
-
-
-
-- **[Gusto (Contractor Payments)](https://gusto.com)**  
-
-  Payroll and people platform supporting domestic and international contractor onboarding, automated e-signed agreements, 1099 filings, and multi-country payouts.
-
-
-
-- **[WorkMarket (ADP)](https://workmarket.com)**  
-
-  Enterprise freelance management system (FMS) engineered to onboard, verify credentials, dispatch work orders, and pay large networks of on-demand field contractors.
-
-
-
-- **[Field Nation](https://fieldnation.com)**  
-
-  On-demand field service marketplace and contractor management platform connecting enterprises with vetted technicians for work order routing, SLA tracking, and automated invoicing.
+| Platform | Description | Starting Price | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- |
+| **[Deel Contractor Management](https://deel.com)** | Global contractor management platform offering localized contracts across 150+ countries, automated W-8/W-9 tax collection, misclassification protection (Deel Shield), and 15+ multi-currency payout methods. | **$49/contractor/month** (Standard); $325/contractor/month (COR) | **Deel HR core platform is free**; no self-serve free trial for paid Contractor Management (guided demo only). |
+| **[Remote Contractor Management](https://remote.com)** | International contractor platform providing automated localized agreements, self-serve onboarding, consolidated multi-currency invoicing, and IP protection in dozens of jurisdictions. | **$29/contractor/month** (Standard, active months only); $99/contractor/month (Plus) | **30-day free trial** upon inviting your first contractor (full standard features; $29/contractor/month after 30 days). |
+| **[Rippling Contractor Management](https://rippling.com)** | Unified workforce platform automating global contractor onboarding, localized contract generation, app/device provisioning, and local-currency payouts across 185+ countries. | **$8/user/month** base platform + custom per-contractor quote | **No self-serve free trial** (sales-led guided demo only). |
+| **[Oyster](https://oysterhr.com)** | Global employment and contractor management platform simplifying cross-border agreements, automated monthly invoicing, tax compliance, and fast local-currency disbursements. | **$29/contractor/month** (Contractor Management) | **30-day free trial** (onboard, pay, and manage contractors with no platform fee during the trial). |
+| **[Plane](https://plane.com)** | Global HR, payroll, and contractor platform supporting automated onboarding, localized contracts, and zero-FX-markup international payouts in 240+ countries and territories. | **$39/contractor/month** (international, active months only) | **Free forever core HRIS platform**; no self-serve free trial for paid contractor/payroll tiers (demo available). |
+| **[Papaya Global](https://papayaglobal.com)** | Enterprise global workforce payments and contractor management suite uniting automated compliance validation, cross-border tax workflows, and regulated global payment rails. | **$5/contractor/month** (Basic, often with $1,000/yr minimum); $35/contractor/month (Plus) | **No free trial** (free product demo upon request). |
+| **[Wingspan](https://wingspan.app)** | End-to-end contractor management and payments platform automating onboarding, 1099/W-8 tax compliance, instant payouts, and embedded contractor benefits. | **$10/Monthly Active Payee/month** ($1,000/month minimum) | **No self-serve free trial** (product demo/walkthrough upon request). |
+| **[Gusto (Contractor Payments)](https://gusto.com)** | Payroll and people platform supporting domestic and international contractor onboarding, automated e-signed agreements, 1099 filings, and multi-country payouts. | **$49/month base + $6/contractor/month** (Simple/Solo plan, active months only) | **No free trial** for core plans (free account setup; billing begins when processing payments). |
+| **[WorkMarket (ADP)](https://workmarket.com)** | Enterprise freelance management system (FMS) engineered to onboard, verify credentials, dispatch work orders, and pay large networks of on-demand field contractors. | **~$12,000–$60,000+/year** (custom-quoted enterprise; ~$2,000+ setup fee) | **No free trial or free plan** (self-guided interactive demo & sales call only). |
+| **[Field Nation](https://fieldnation.com)** | On-demand field service marketplace and contractor management platform connecting enterprises with vetted technicians for work order routing, SLA tracking, and automated invoicing. | **10%–13.9% service fee** per work order (technicians); custom-quoted buyer plans | **Free trial / evaluation period available upon request** (sales-led demo/quote required). |
 
 
 
